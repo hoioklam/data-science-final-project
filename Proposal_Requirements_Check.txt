@@ -1,0 +1,60 @@
+Proposal requirements check — 3 November 2026
+Class C - Team 05
+
+Source: https://ummoodle.um.edu.mo/mod/assign/view.php?id=1265507
+The complete instructions were read from the authenticated course page on
+3 November 2026. This check concerns the proposal and does not certify completion
+of separate minutes, video or final-project submissions.
+
+FORMAT
+PASS: one PDF, 13 A4 pages including the cover and references (maximum 15).
+The Word file is the editable companion; submit the PDF to the proposal link.
+
+CONTENT
+1. PASS — Cover page
+   Page 1: course code and name, Class C - Team 05, title, submission date and all six names/IDs.
+2. PASS — Title and research questions
+   Pages 1 and 2: focused title and four precise, connected research questions.
+3. PASS — Project purpose
+   Page 2: expected learning outcomes, skills and tourism/economic measurement knowledge.
+4. PASS — Data context
+   Page 3: Macao SAR, China; tourism domain; two official dataset links, coverage, units and sample-size limits.
+5. PASS — Tasks and deliverables
+   Pages 6-7: work steps, tools/course guides, outputs and remaining verification/reporting tasks.
+6. PASS — Success criteria
+   Page 7: explicit checks for RQ coverage, data quality, validation boundaries, figures, reproducibility and review closure.
+7. PASS — Team collaboration
+   Pages 7-8: six members, roles, responsibilities, handoffs, weekly meetings, joint decisions and working rules.
+8. PASS — Timeline
+   Pages 8-9: 5 November to 2 December 2026 in four seven-day blocks; milestones include review, rehearsal and final delivery.
+9. PASS — References
+   Page 13: 17 sources with author-date citations, italic titles and 1.27 cm hanging indents.
+
+TEAM INFORMATION
+Names, IDs and confirmed roles were checked against the supplied Team Work Plan 1
+and the group-photo PDF. Hyphenated IDs in the work plan and compact MC IDs in the
+photo file refer to the same six IDs. Roles remain: HANG XIJI as coordinator;
+XU CHENYANG as scribe; WU XIAQIN as progress tracker; HO IOK LAM as liaison;
+HANG XIJI and GUO XIAOYU as joint analysts/developers; SONG XUHUIYANG as reviewer;
+and HO IOK LAM and WU XIAQIN as reporters.
+
+SCIENTIFIC CONSISTENCY
+The four RQs, numerical analyses, data and scientific tables retain the reviewed
+results. Existing experiments are labelled as preliminary feasibility evidence.
+Remaining work is team reproduction, interpretation, integration, review, rehearsal
+and delivery. Alpha/model selection remains based on 2024 validation; 2025 is a
+historical holdout that was previously viewed in EDA. Nominal expenditure, aggregate
+observation units and limits on causal interpretation remain explicit.
+
+SUBMISSION
+Planned proposal submission: 5 November 2026.
+Deadline: 5 November 2026 at 23:00 (Macao time).
+Every member must submit the same team proposal PDF independently. A coordinator's
+submission does not count as every member's submission. No upload or submission
+was performed as part of this document revision.
+
+The final project activities are scheduled to finish on 2 December, within four
+weeks of the planned proposal submission and before the general 5 December project
+deadline. The revised proposal schedule takes precedence over the longer schedule
+in the earlier work plan for this project plan. If the actual proposal submission
+date changes, keep the cover and schedule consistent with the four-week limit.
